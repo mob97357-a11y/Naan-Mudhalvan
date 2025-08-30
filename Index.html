@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kanishka A — Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Kanishka A, B.Sc CS (KPR College of Arts Science and Research) — Web Developer specializing in responsive, accessible, and performant web apps." />
+  <meta name="theme-color" content="#0f172a" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kanishka A — Web Developer" />
+  <meta property="og:description" content="Responsive, accessible, and performant web experiences." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/preview.png" />
+  <meta property="og:url" content="https://your-domain.example/" />
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI'],
+            body: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI'],
+          },
+          boxShadow: {
+            soft: '0 10px 25px -5px rgba(0,0,0,.15), 0 8px 10px -6px rgba(0,0,0,.12)'
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .grain { background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); background-size: 10px 10px; }
+  </style>
+ 
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter' font-size='32' fill='white'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kanishka A",
+    "jobTitle": "Web Developer",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "KPR College of Arts Science and Research"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/",
+      "https://github.com/"
+    ]
+  }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-body selection:bg-indigo-600 selection:text-white">
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-slate-950/60">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 shadow-soft">KA</span>
+        <span class="font-semibold tracking-tight group-hover:text-indigo-400">Kanishka A</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#projects" class="hover:text-indigo-300">Projects</a>
+        <a href="#skills" class="hover:text-indigo-300">Skills</a>
+        <a href="#about" class="hover:text-indigo-300">About</a>
+        <a href="#contact" class="hover:text-indigo-300">Contact</a>
+        <button id="themeToggle" aria-label="Toggle dark mode" class="ml-2 px-3 py-1 rounded-lg bg-slate-800/60 hover:bg-slate-800 ring-1 ring-white/10">🌗</button>
+      </div>
+      <button class="md:hidden p-2 rounded-lg ring-1 ring-white/10" id="menuBtn" aria-label="Open menu">☰</button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden px-6 pb-4 space-y-2 bg-slate-900/80">
+      <a href="#projects" class="block py-2 hover:text-indigo-300">Projects</a>
+      <a href="#skills" class="block py-2 hover:text-indigo-300">Skills</a>
+      <a href="#about" class="block py-2 hover:text-indigo-300">About</a>
+      <a href="#contact" class="block py-2 hover:text-indigo-300">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20 bg-gradient-to-br from-indigo-600 via-fuchsia-500 to-emerald-400 blur-3xl"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 relative">
+      <div class="max-w-3xl">
+        <p class="text-sm uppercase tracking-[.25em] text-indigo-300/90">B.Sc Computer Science • KPR College of Arts Science and Research</p>
+        <h1 class="mt-4 text-4xl sm:text-6xl font-extrabold leading-tight">
+          Hi, I’m <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-300">Kanishka .A</span><br/>
+          a Web Developer crafting clean, fast, accessible websites.
+        </h1>
+        <p class="mt-5 text-slate-300 max-w-2xl">I build responsive interfaces, performant back‑ends, and thoughtful user experiences. My focus is modern JavaScript, reusable UI, and pixel‑perfect delivery.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 font-medium shadow-soft">View Projects →</a>
+          <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 ring-1 ring-white/10">Contact Me</a>
+          <a href="./Kanishka_A_Resume.pdf" download class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 font-medium shadow-soft">Download Résumé</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights / Stats -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-2xl p-5 bg-slate-900/60 ring-1 ring-white/10">
+        <p class="text-3xl font-extrabold">10+ </p>
+        <p class="text-slate-300">Completed Projects</p>
+      </div>
+      <div class="rounded-2xl p-5 bg-slate-900/60 ring-1 ring-white/10">
+        <p class="text-3xl font-extrabold">95% </p>
+        <p class="text-slate-300">Mobile‑first Lighthouse Score</p>
+      </div>
+      <div class="rounded-2xl p-5 bg-slate-900/60 ring-1 ring-white/10">
+        <p class="text-3xl font-extrabold"><span class="align-middle">⏱️</span> <span class="align-middle">&lt;2s</span></p>
+        <p class="text-slate-300">Average page load</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="flex items-end justify-between gap-4">
+      <h2 class="text-3xl sm:text-4xl font-extrabold">Featured Projects</h2>
+      <a href="#contact" class="text-sm hover:text-indigo-300">Need something similar?</a>
+    </div>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <!-- Project 1 -->
+      <article class="group rounded-2xl overflow-hidden bg-slate-900/60 ring-1 ring-white/10">
+        <div class="aspect-video bg-gradient-to-tr from-indigo-600 to-cyan-400 group-hover:opacity-90 transition-opacity"></div>
+        <div class="p-6 space-y-3">
+          <h3 class="text-2xl font-bold">CommerceLite — Minimal E‑commerce</h3>
+          <p class="text-slate-300">Responsive storefront with cart, checkout mock, and product filters. Built with semantic HTML, Tailwind CSS, and vanilla JavaScript. Focus on accessibility and performance.</p>
+          <ul class="flex flex-wrap gap-2 text-xs">
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">HTML</li>
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Tailwind</li>
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">JavaScript</li>
+          </ul>
+          <div class="pt-2 flex items-center gap-4 text-sm">
+            <a href="#" class="hover:text-indigo-300">Live Demo</a>
+            <a href="#" class="hover:text-indigo-300">Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="group rounded-2xl overflow-hidden bg-slate-900/60 ring-1 ring-white/10">
+        <div class="aspect-video bg-gradient-to-tr from-fuchsia-500 to-amber-300 group-hover:opacity-90 transition-opacity"></div>
+        <div class="p-6 space-y-3">
+          <h3 class="text-2xl font-bold">InsightBoard — Analytics Dashboard</h3>
+          <p class="text-slate-300">Interactive dashboard with charts, filters, and responsive grid. API‑ready components and lazy loading for fast UX.</p>
+          <ul class="flex flex-wrap gap-2 text-xs">
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">React (optional)</li>
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Chart.js</li>
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">REST</li>
+          </ul>
+          <div class="pt-2 flex items-center gap-4 text-sm">
+            <a href="#" class="hover:text-indigo-300">Live Demo</a>
+            <a href="#" class="hover:text-indigo-300">Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="group rounded-2xl overflow-hidden bg-slate-900/60 ring-1 ring-white/10 md:col-span-2">
+        <div class="aspect-[21/9] bg-gradient-to-r from-emerald-400 via-cyan-400 to-indigo-500 group-hover:opacity-90 transition-opacity"></div>
+        <div class="p-6 space-y-3">
+          <h3 class="text-2xl font-bold">KanFolio — Personal Portfolio Template</h3>
+          <p class="text-slate-300">A fast, SEO‑friendly portfolio starter you’re viewing now. Includes dark mode, semantic markup, and JSON‑LD schema.</p>
+          <ul class="flex flex-wrap gap-2 text-xs">
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">SEO</li>
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">A11y</li>
+            <li class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Performance</li>
+          </ul>
+          <div class="pt-2 flex items-center gap-4 text-sm">
+            <a href="#" class="hover:text-indigo-300">Live Demo</a>
+            <a href="#" class="hover:text-indigo-300">Source Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <h2 class="text-3xl sm:text-4xl font-extrabold">Skills & Tools</h2>
+    <p class="mt-2 text-slate-300">Practical, production‑ready stack for modern web development.</p>
+
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-2xl p-5 bg-slate-900/60 ring-1 ring-white/10">
+        <h3 class="font-semibold mb-2">Frontend</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">HTML5</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">CSS3</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Tailwind</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">JavaScript (ES6+)</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">React (basic)</span>
+        </div>
+      </div>
+      <div class="rounded-2xl p-5 bg-slate-900/60 ring-1 ring-white/10">
+        <h3 class="font-semibold mb-2">Backend</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Node.js</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Express</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">REST APIs</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">MongoDB</span>
+        </div>
+      </div>
+      <div class="rounded-2xl p-5 bg-slate-900/60 ring-1 ring-white/10">
+        <h3 class="font-semibold mb-2">Tooling</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Git & GitHub</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Vite</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Figma</span>
+          <span class="px-2 py-1 rounded-lg bg-slate-800 ring-1 ring-white/10">Netlify/Vercel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid gap-8 md:grid-cols-2 items-start">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold">About Me</h2>
+        <p class="mt-4 text-slate-300 leading-relaxed">I’m a B.Sc Computer Science graduate from <span class="font-semibold">KPR College of Arts Science and Research</span>. As a Web Developer, I enjoy transforming ideas into robust digital products. I focus on accessibility (WCAG), semantic HTML, and performance budgets so every user gets a smooth experience.</p>
+        <ul class="mt-4 list-disc list-inside text-slate-300 space-y-1">
+          <li>Strong fundamentals: HTML, CSS, JavaScript</li>
+          <li>Mobile‑first design & responsive layouts</li>
+          <li>Clean code, reusable components, and Git workflows</li>
+        </ul>
+        <div class="mt-6 flex gap-3">
+          <a href="https://www.linkedin.com/" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 ring-1 ring-white/10">LinkedIn</a>
+          <a href="https://github.com/" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 ring-1 ring-white/10">GitHub</a>
+          <a href="mailto:hello@example.com?subject=Hi%20Kanishka" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 ring-1 ring-white/10">Email</a>
+        </div>
+      </div>
+      <div class="rounded-3xl overflow-hidden ring-1 ring-white/10 bg-slate-900/60 p-6">
+        <h3 class="font-semibold text-xl">What I Offer</h3>
+        <div class="mt-4 grid sm:grid-cols-2 gap-3 text-sm">
+          <div class="p-4 rounded-2xl bg-slate-800/60 ring-1 ring-white/10">
+            <p class="font-semibold">Landing Pages</p>
+            <p class="text-slate-300">High‑converting, fast, and SEO‑ready.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-800/60 ring-1 ring-white/10">
+            <p class="font-semibold">Portfolios</p>
+            <p class="text-slate-300">Showcase skills with clean UI and clear content.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-800/60 ring-1 ring-white/10">
+            <p class="font-semibold">Dashboards</p>
+            <p class="text-slate-300">Data‑driven UIs with accessibility in mind.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-800/60 ring-1 ring-white/10">
+            <p class="font-semibold">E‑commerce</p>
+            <p class="text-slate-300">Usable carts, filters, and product flows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials (sample) -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="rounded-3xl p-6 md:p-10 bg-gradient-to-br from-slate-900 to-slate-800 ring-1 ring-white/10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold">What People Say</h2>
+      <div class="mt-6 grid gap-6 md:grid-cols-3 text-sm">
+        <figure class="p-5 rounded-2xl bg-slate-900/60 ring-1 ring-white/10">
+          <blockquote class="text-slate-300">“Clean code, thoughtful design, and quick delivery. Great collaboration throughout.”</blockquote>
+          <figcaption class="mt-3 text-slate-400">— Sample Client, Startup Founder</figcaption>
+        </figure>
+        <figure class="p-5 rounded-2xl bg-slate-900/60 ring-1 ring-white/10">
+          <blockquote class="text-slate-300">“Turned our wireframes into a smooth, responsive website with excellent performance.”</blockquote>
+          <figcaption class="mt-3 text-slate-400">— Product Manager</figcaption>
+        </figure>
+        <figure class="p-5 rounded-2xl bg-slate-900/60 ring-1 ring-white/10">
+          <blockquote class="text-slate-300">“Understood accessibility requirements and implemented them perfectly.”</blockquote>
+          <figcaption class="mt-3 text-slate-400">— UX Designer</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid gap-8 md:grid-cols-2 items-start">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Let’s Work Together</h2>
+        <p class="mt-2 text-slate-300">Have an idea or opportunity? I’m open to internships, freelance, and full‑time roles as a Web Developer.</p>
+        <ul class="mt-4 text-slate-300 space-y-2">
+          <li>📍 Based in India (open to remote)</li>
+          <li>🧑‍🎓 Qualification: B.Sc CS</li>
+          <li>🏫 College: KPR College of Arts Science and Research</li>
+          <li>💼 Job Role: Web Developer</li>
+        </ul>
+      </div>
+      <form class="rounded-3xl p-6 bg-slate-900/60 ring-1 ring-white/10 space-y-4" action="mailto:hello@example.com" method="post" enctype="text/plain">
+        <div>
+          <label for="name" class="block text-sm mb-1">Your Name</label>
+          <input id="name" name="name" type="text" required class="w-full px-3 py-2 rounded-xl bg-slate-800 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label for="email" class="block text-sm mb-1">Email</label>
+          <input id="email" name="email" type="email" required class="w-full px-3 py-2 rounded-xl bg-slate-800 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label for="message" class="block text-sm mb-1">Message</label>
+          <textarea id="message" name="message" rows="4" required class="w-full px-3 py-2 rounded-xl bg-slate-800 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+        </div>
+        <button type="submit" class="w-full px-4 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 font-medium shadow-soft">Send Message</button>
+        <p class="text-xs text-slate-400">Tip: Replace <code>hello@example.com</code> with your email or use a form service.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-400">© <span id="year"></span> Kanishka A. All rights reserved.</p>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#home" class="hover:text-indigo-300">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Theme toggle (prefers-color-scheme aware)
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const stored = localStorage.getItem('theme');
+    if (stored) document.documentElement.dataset.theme = stored;
+    themeToggle?.addEventListener('click', () => {
+      const current = root.dataset.theme === 'light' ? 'dark' : 'light';
+      root.dataset.theme = current;
+      localStorage.setItem('theme', current);
+      document.body.classList.toggle('bg-white');
+      document.body.classList.toggle('text-slate-900');
+    });
+  </script>
+</body>
+</html>
